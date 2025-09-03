@@ -8,7 +8,7 @@ Gary Vilano
 Saint Leo University
 Mobile Application Development COM-437-OL01
 Derrick Worsley
-April 9, 2025
+September 2, 2025
 
 
 
@@ -24,11 +24,11 @@ Overview: Develop an Android app to streamline work-hour tracking for small busi
 
 Objectives: Provide a mobile solution for accurate time logging and scheduling; improve efficiency and data accuracy for timecard submissions. These points represent an ideal set of goals.
 
-Scope: The target audience for this mobile application consists of employees with diverse and often challenging work environments, requiring a flexible and reliable solution for accurate time logging and scheduling. This includes emergency response workers, such as firefighters, police officers, and EMTs, who need to track their hours while on duty or during training exercises, and fieldworkers like sales representatives, construction workers, and maintenance personnel who often lack access to traditional time-tracking methods. Additionally, the app caters to remote workers who require a flexible solution for tracking their hours, traveling employees who need to log hours while on the move, and system outage workers who may need to manually track their time during technical issues or outages. By addressing the needs of these diverse employee groups, this mobile application aims to provide a seamless and efficient experience for accurate time logging and scheduling.
+Scope: The target audience for this mobile application consists of members with diverse and often challenging work environments, requiring a flexible and reliable solution for accurate time logging and scheduling. This includes emergency response workers, such as firefighters, police officers, and EMTs, who need to track their hours while on duty or during training exercises, and fieldworkers like sales representatives, construction workers, and maintenance personnel who often lack access to traditional time-tracking methods. Additionally, the app caters to remote workers who require a flexible solution for tracking their hours, traveling members who need to log hours while on the move, and system outage workers who may need to manually track their time during technical issues or outages. By addressing the needs of these diverse groups, this mobile application aims to provide a seamless and efficient experience for accurate time logging and scheduling.
  
 II. Problem Addressing
-a.	Core Issue: Employees in variable work environments struggle with accurate time logging and scheduling due to lack of access to traditional time-tracking methods.
-b.	Business Challenge: Inaccurate timecards can delay payroll and cause disputes, affecting employee morale and productivity.
+a.	Core Issue: Employees, hereinafter known as Members for this outline, struggle with accurate time logging and scheduling in variable work environments due to a lack of access to traditional time-tracking methods.
+b.	Business Challenge: Inaccurate timecards can delay payroll and cause disputes, affecting members' morale and productivity.
 c.	User Pain Point: Relying on manual time tracking or paper-based systems leads to inefficiency and errors.
  
 III. Platform
@@ -36,11 +36,11 @@ a.	Target: Android devices (smartphones and tablets) for mobile access and flexi
 b.	Features: Intuitive user interface, real-time notifications, and seamless syncing with the company's HR system
  
 IV. Functionality
-a.	User Accounts: Secure registration and login process for employees to access their time-tracking dashboard
+a.	User Accounts: Secure registration and login process for members to access their time-tracking dashboard
 b.	Time Tracking: Accurate and efficient time logging capabilities, including manual entry or automatic tracking via GPS and calendar integration
-c.	Scheduling: Easy-to-use scheduling feature for employees to view and manage their work schedules in real-time
+c.	Scheduling: Easy-to-use scheduling feature for members to view and manage their work schedules in real-time
 d.	Notifications: Customizable notifications for upcoming shifts, schedule changes, and time-tracking reminders
-e.	Reporting: Detailed reports for HR and management to monitor employee productivity, attendance, and workload
+e.	Reporting: Detailed reports for HR and management to monitor member productivity, attendance, and workload
 
 V. Design (Wireframes)
 a.	UI Layouts: Intuitive navigation and user-friendly design for easy access to features and functions.
@@ -49,7 +49,7 @@ c.	Wireframes: Basic sketches to map screen elements and user journeys
 
 VI. Implementation Details
 a.	API Integration: Integrate APIs for data syncing and processing with the company's HR system.
-b.	Database Design: Design a database to securely store employee information, time logs, and schedule data.
+b.	Database Design: Design a database to securely store member information, time logs, and schedule data.
 c.	Security Measures: Implement encryption and role-based access control to ensure secure data storage and transmission.
 
 VII. Project Timeline
