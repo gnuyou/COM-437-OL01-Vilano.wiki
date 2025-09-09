@@ -90,3 +90,4 @@ Cribasoft, LLC. (2024, November 4). Hours Tracker Time Tracking. Google Play. Re
 
 Hindy, J. (2024, July 17). 10 best work log apps and timesheet apps for Android. Android Authority. Retrieved from https://www.androidauthority.com/best-work-log-apps-time-sheet-apps-android-3142252/
 
+[Wireframe Drawing.pdf](https://github.com/user-attachments/files/22224373/Wireframe.Drawing.pdf)
